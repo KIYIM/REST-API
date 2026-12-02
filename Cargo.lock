@@ -1051,11 +1051,13 @@ version = "0.1.0"
 dependencies = [
  "argon2",
  "axum",
+ "http-body-util",
  "jsonwebtoken",
  "serde",
  "serde_json",
  "sqlx",
  "tokio",
+ "tower",
 ]
 
 [[package]]
